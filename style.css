@@ -1,0 +1,113 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --color-primary: #D72638;
+    --color-secondary: #F26B3B;
+    --color-accent: #FED500;
+    --color-success: #54BE8D;
+    --color-info: #26AAD1;
+    --color-light: #F8F8F8;
+    --color-dark: #1E1E1E;
+}
+
+body {
+    font-family: 'Alpino Variable', sans-serif;
+    background-color: #F8F8F8;
+    color:#1E1E1E;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #1E1E1E;
+    color:#F8F8F8;
+    padding: 1rem 0;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 1rem;
+}
+
+nav a {
+    color:#F8F8F8;
+    text-decoration: none;
+}
+
+section {
+    padding: 2rem;
+    margin: 1rem 0;
+}
+
+#hero {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #26AAD1;
+    color:#070320;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero-image img {
+    max-width: 100%;
+    height: auto;
+}
+
+#products {
+    text-align: center;
+}
+img{
+    max-width: 25%;
+    max-height: 25%;
+}
+
+.product-grid {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.product-item {
+    width: 30%;
+    margin-bottom: 2rem;
+    padding: 1rem;
+    border: 1px solid #ddd;
+    background-color: #fff;
+}
+
+footer {
+    background-color:#1E1E1E;
+    color: #F8F8F8;
+    text-align: center;
+    padding: 1rem 0;
+}
+
+@media (max-width: 768px) {
+    #hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .product-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .product-item {
+        width: 80%;
+    }
+}
+
+
